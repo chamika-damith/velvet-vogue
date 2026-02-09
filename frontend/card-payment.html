@@ -1,0 +1,56 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Velvet Vogue | Card Payment</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="inner">
+      <a class="brand" href="index.html"><img src="assets/img/logo.png"><span>Velvet Vogue</span></a>
+      <div class="nav">
+        <span class="pill" id="navUser">Guest</span>
+        <a href="products.html">Shop</a>
+        <a href="order-history.html" id="navOrders">My Orders</a>
+        <a href="cart.html">Cart (<b id="navCartCount">0</b>)</a>
+        <a class="btn btn-outline" href="login.html" id="btnLogin">Login</a>
+        <button class="btn" id="btnLogout" onclick="VV.logout()">Logout</button>
+        <a class="btn btn-outline" href="admin.html" id="navAdmin">Admin</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="panel">
+      <h2 style="margin:0 0 10px 0">Card Payment</h2>
+      <div id="status" class="notice" style="display:none"></div>
+
+      <label>Card Number</label>
+      <input class="input" id="cardNo" placeholder="1234 5678 9012 3456">
+
+      <div class="row" style="grid-template-columns:1fr 1fr">
+        <div>
+          <label>Expiry</label>
+          <input class="input" id="exp" placeholder="MM/YY">
+        </div>
+        <div>
+          <label>CVV</label>
+          <input class="input" id="cvv" placeholder="123">
+        </div>
+      </div>
+
+      <div style="height:12px"></div>
+      <button class="btn" id="btnPay">Pay & Place Order</button>
+      <div class="small" style="margin-top:10px">Demo only. No real payment gateway.</div>
+    </div>
+  </div>
+
+  <div class="footer"><b>@Velvet Vogue</b> • All rights reserved</div>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/card-payment.js"></script>
+</body>
+</html>
+

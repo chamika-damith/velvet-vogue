@@ -1,0 +1,67 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Velvet Vogue | Login</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="inner">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo.png" alt="Velvet Vogue">
+        <span>Velvet Vogue</span>
+      </a>
+
+      <div class="nav">
+        <span class="pill" id="navUser">Guest</span>
+        <a href="products.html">Shop</a>
+        <a href="contact.html">Support</a>
+        <a href="cart.html">Cart (<b id="navCartCount">0</b>)</a>
+        <a class="btn btn-outline" href="login.html" id="btnLogin">Login</a>
+        <button class="btn" id="btnLogout" onclick="VV.logout()">Logout</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+
+    <div class="form-grid">
+      <!-- LOGIN -->
+      <div class="panel">
+        <h2 style="margin:0 0 14px;">Login</h2>
+        <input class="input" id="loginEmail" placeholder="Email">
+        <div style="height:10px"></div>
+        <input class="input" id="loginPass" type="password" placeholder="Password">
+        <div style="height:12px"></div>
+        <button class="btn bigbtn" id="btnDoLogin">Login</button>
+        <div id="loginMsg" class="notice bad" style="display:none"></div>
+      </div>
+
+      <!-- REGISTER -->
+      <div class="panel">
+        <h2 style="margin:0 0 14px;">Create Account</h2>
+        <input class="input" id="regName" placeholder="Full name">
+        <div style="height:10px"></div>
+        <input class="input" id="regEmail" placeholder="Email">
+        <div style="height:10px"></div>
+        <input class="input" id="regPass" type="password" placeholder="Password (min 6)">
+        <div style="height:12px"></div>
+        <button class="btn bigbtn" id="btnDoRegister">Register</button>
+        <div id="regMsg" class="notice" style="display:none"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer">
+    <b>@ Velvet Vogue</b> • All rights reserved
+  </div>
+
+  <script src="assets/js/app.js?v=1"></script>
+  <script src="assets/js/auth.js?v=1"></script>
+</body>
+</html>
+

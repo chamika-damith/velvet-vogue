@@ -1,0 +1,81 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Velvet Vogue | Admin Products</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="inner">
+      <a class="brand" href="admin.html">
+        <img src="assets/img/logo.png" alt="Velvet Vogue">
+        <span>Velvet Vogue (Admin)</span>
+      </a>
+
+      <div class="nav">
+        <span class="pill" id="navUser">Admin</span>
+        <a href="admin.html">Products</a>
+        <a href="admin-orders.html">Orders</a>
+        <button class="btn" onclick="VV.logout()">Logout</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="form-grid">
+      <!-- LEFT LIST -->
+      <div class="panel">
+        <h2 style="margin:0 0 10px;">Products</h2>
+        <button class="btn bigbtn" id="btnNew">+ New Product</button>
+        <div style="height:14px"></div>
+        <div id="list"></div>
+      </div>
+
+      <!-- RIGHT FORM -->
+      <div class="panel">
+        <h2 style="margin:0 0 10px;">Insert / Update</h2>
+
+        <input id="pid" class="input" placeholder="ProductId (auto)" disabled>
+        <div style="height:10px"></div>
+
+        <input id="name" class="input" placeholder="Title">
+        <div style="height:10px"></div>
+
+        <input id="category" class="input" placeholder="Category (shirt/shoe/hoodie...)">
+        <div style="height:10px"></div>
+
+        <textarea id="description" class="input" rows="4" placeholder="Description"></textarea>
+
+        <div style="height:10px"></div>
+        <div style="color:#6b7280;font-weight:800;margin-bottom:6px;">
+          Variants (one per line):
+          <div style="font-weight:700;margin-top:4px;">
+            color|image|price|sizes(comma)|stock
+          </div>
+          <div style="font-weight:700;margin-top:4px;">
+            Example: Grey|hoodie-grey.jpg|6500|S,M,L,XL|10
+          </div>
+        </div>
+        <textarea id="variants" class="input" rows="8" placeholder="Grey|hoodie-grey.jpg|6500|S,M,L,XL|10"></textarea>
+
+        <div style="height:12px"></div>
+        <button class="btn bigbtn" id="btnSave">Save</button>
+        <div style="height:10px"></div>
+        <button class="btn btn-danger bigbtn" id="btnDelete">Delete Selected</button>
+
+        <div id="msg" class="notice" style="display:none;margin-top:12px;"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <b>@ Velvet Vogue</b> • Admin Panel
+  </div>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/admin.js"></script>
+</body>
+</html>

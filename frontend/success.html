@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Velvet Vogue | Success</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="inner">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo.png" alt="Velvet Vogue">
+        <span>Velvet Vogue</span>
+      </a>
+      <div class="nav">
+        <span class="pill" id="navUser">Guest</span>
+        <a href="products.html">Shop</a>
+        <a href="order-history.html" id="navOrders">My Orders</a>
+        <a href="cart.html">Cart (<b id="navCartCount">0</b>)</a>
+        <a class="btn btn-outline" href="login.html" id="btnLogin">Login</a>
+        <button class="btn" id="btnLogout" onclick="VV.logout()">Logout</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="panel" style="max-width:720px;margin:auto;text-align:center;">
+      <h2 style="margin:0 0 8px;">Order Placed ✅</h2>
+      <p style="margin:0;color:#6b7280;line-height:1.7;">
+        Thank you for shopping with Velvet Vogue. Your order has been created successfully.
+      </p>
+      <div style="height:14px"></div>
+      <a class="btn" href="order-history.html">View My Orders</a>
+      <a class="btn btn-outline" href="products.html" style="margin-left:10px;">Continue Shopping</a>
+    </div>
+  </div>
+
+  <div class="footer">
+    <b>@ Velvet Vogue</b> • All rights reserved
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

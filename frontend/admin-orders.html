@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Velvet Vogue | Admin Orders</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="inner">
+      <a class="brand" href="admin.html">
+        <img src="assets/img/logo.png" alt="Velvet Vogue">
+        <span>Velvet Vogue (Admin)</span>
+      </a>
+
+      <div class="nav">
+        <span class="pill" id="navUser">Admin</span>
+        <a href="admin.html">Products</a>
+        <a href="admin-orders.html">Orders</a>
+        <button class="btn" onclick="VV.logout()">Logout</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="form-grid">
+      <div class="panel">
+        <h2 style="margin:0 0 10px;">Orders</h2>
+        <div id="orders"></div>
+        <div id="status" class="notice" style="display:none"></div>
+      </div>
+
+      <div class="panel">
+        <h2 style="margin:0 0 10px;">Order Details</h2>
+        <div id="details" class="notice">Select an order to view details.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <b>@ Velvet Vogue</b> • Admin Panel
+  </div>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/admin-orders.js"></script>
+</body>
+</html>

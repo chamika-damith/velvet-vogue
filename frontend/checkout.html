@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Velvet Vogue | Checkout</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- TOPBAR -->
+  <div class="topbar">
+    <div class="inner">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo.png" alt="Velvet Vogue">
+        <span>Velvet Vogue</span>
+      </a>
+
+      <div class="nav">
+        <span class="pill" id="navUser">Guest</span>
+        <a href="cart.html">Cart (<b id="navCartCount">0</b>)</a>
+        <a class="btn btn-outline" href="login.html" id="btnLogin">Login</a>
+        <button class="btn" id="btnLogout" onclick="VV.logout()">Logout</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN -->
+  <main class="main">
+    <div class="container">
+      <div class="panel" style="max-width:980px;margin:0 auto;">
+        <h2 style="margin:0 0 6px;">Checkout</h2>
+        <div style="font-weight:900;margin-bottom:18px;">
+          Total: <span id="total">Rs. 0.00</span>
+        </div>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+          <div>
+            <div style="font-weight:800;margin:0 0 6px;">Full Name</div>
+            <input id="fullName" class="input" placeholder="Full Name">
+          </div>
+
+          <div>
+            <div style="font-weight:800;margin:0 0 6px;">Phone</div>
+            <input id="phone" class="input" placeholder="Phone">
+          </div>
+
+          <div style="grid-column:1 / -1;">
+            <div style="font-weight:800;margin:0 0 6px;">Address</div>
+            <textarea id="address" class="input" placeholder="Address" rows="4"></textarea>
+          </div>
+        </div>
+
+        <div style="display:flex;gap:30px;flex-wrap:wrap;margin:16px 0 10px;">
+          <label style="display:flex;gap:10px;align-items:center;">
+            <input type="radio" name="pay" id="payCOD" value="COD" checked>
+            <b>Cash on Delivery</b>
+          </label>
+          <label style="display:flex;gap:10px;align-items:center;">
+            <input type="radio" name="pay" id="payCard" value="CARD">
+            <b>Card Payment</b>
+          </label>
+        </div>
+
+        <button class="btn bigbtn" id="btnContinue">Continue</button>
+        <div id="status" class="notice" style="display:none;margin-top:12px;"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <b>© Velvet Vogue</b> • All rights reserved
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/checkout.js"></script>
+</body>
+</html>

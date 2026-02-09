@@ -1,0 +1,74 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Velvet Vogue | Product Details</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="inner">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo.png" alt="Velvet Vogue">
+        <span>Velvet Vogue</span>
+      </a>
+
+      <div class="nav">
+        <span class="pill" id="navUser">Guest</span>
+        <a href="products.html">Shop</a>
+        <a href="order-history.html" id="navOrders">My Orders</a>
+        <a href="cart.html">Cart (<b id="navCartCount">0</b>)</a>
+        <a class="btn btn-outline" href="login.html" id="btnLogin">Login</a>
+        <button class="btn" id="btnLogout" onclick="VV.logout()">Logout</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="form-grid">
+      <!-- LEFT IMAGE -->
+      <div class="panel">
+        <img id="mainImg" src="assets/img/home-page.jpg" style="width:100%;height:420px;object-fit:contain;border:1px solid #e5e7eb;border-radius:18px;background:#fff;padding:10px">
+      </div>
+
+      <!-- RIGHT DETAILS -->
+      <div class="panel">
+        <h2 id="pName" style="margin:0 0 6px;">Product</h2>
+        <div id="pDesc" style="color:#6b7280;line-height:1.7;margin-bottom:10px;">Description</div>
+        <div class="price" id="pPrice" style="font-size:22px;margin-bottom:14px;">Rs. 0.00</div>
+
+        <div style="font-weight:800;margin:10px 0 8px;">Choose Color</div>
+        <div class="chips" id="colorChips"></div>
+
+        <div style="font-weight:800;margin:16px 0 8px;">Choose Size</div>
+        <select id="sizeSelect" class="input">
+          <option value="">Select Size</option>
+        </select>
+
+        <div style="font-weight:800;margin:16px 0 8px;">Qty</div>
+        <input id="qty" class="input" type="number" min="1" value="1">
+
+        <button class="btn bigbtn" id="btnAdd" style="margin-top:14px;">Add to Cart</button>
+
+        <div id="loginHint" class="notice bad" style="display:none;margin-top:12px;">
+          Please login to buy products.
+        </div>
+
+        <div id="status" class="notice" style="display:none"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <b>@ Velvet Vogue</b> • All rights reserved
+  </div>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/product-details.js"></script>
+</body>
+</html>
+
+
+

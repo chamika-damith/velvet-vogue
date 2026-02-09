@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Velvet Vogue | Products</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+  <!-- TOPBAR -->
+  <div class="topbar">
+    <div class="inner">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo.png" alt="Velvet Vogue">
+        <span>Velvet Vogue</span>
+      </a>
+
+      <div class="nav">
+        <span class="pill" id="navUser">Guest</span>
+        <a href="index.html">Home</a>
+        <a href="products.html" class="active">Shop</a>
+
+        <!-- hidden for Guest by app.js -->
+        <a href="order-history.html" id="navOrders">My Orders</a>
+
+        <a href="cart.html">Cart (<b id="navCartCount">0</b>)</a>
+
+        <!-- optional support -->
+        <a href="contact.html">Support</a>
+
+        <a class="btn btn-outline" href="login.html" id="btnLogin">Login</a>
+        <button class="btn" id="btnLogout" onclick="VV.logout()">Logout</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN -->
+  <main class="main">
+    <div class="container">
+      <div class="panel">
+        <h2 style="margin:0 0 10px;">All Products</h2>
+
+        <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:14px;">
+          <input id="q" class="input"
+                 placeholder="Search products (shirt, saree, hoodie...)"
+                 style="flex:1;min-width:260px;">
+          <button class="btn" id="btnClear" style="min-width:140px;">Clear</button>
+        </div>
+
+        <!-- Status -->
+        <div id="status" class="notice" style="display:none"></div>
+
+        <!-- Products Grid -->
+        <div id="grid" class="grid"></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <b>© Velvet Vogue</b> • All rights reserved
+  </footer>
+
+  <!-- Scripts (order is correct) -->
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/products.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Velvet Vogue | My Orders</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="inner">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo.png" alt="Velvet Vogue">
+        <span>Velvet Vogue</span>
+      </a>
+
+      <div class="nav">
+        <span class="pill" id="navUser">Guest</span>
+        <a href="products.html">Shop</a>
+        <a href="order-history.html" id="navOrders">My Orders</a>
+        <a href="cart.html">Cart (<b id="navCartCount">0</b>)</a>
+        <a class="btn btn-outline" href="login.html" id="btnLogin">Login</a>
+        <button class="btn" id="btnLogout" onclick="VV.logout()">Logout</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="panel">
+      <h2 style="margin:0 0 10px;">My Orders</h2>
+      <div id="list"></div>
+      <div id="status" class="notice" style="display:none"></div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <b>@ Velvet Vogue</b> • All rights reserved
+  </div>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/order-history.js"></script>
+</body>
+</html>

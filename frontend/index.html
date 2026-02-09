@@ -1,0 +1,71 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Velvet Vogue | Home</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="inner">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo.png" alt="Velvet Vogue">
+        <span>Velvet Vogue</span>
+      </a>
+
+      <div class="nav">
+        <span class="pill" id="navUser">Guest</span>
+        <a href="products.html">Shop</a>
+        <a href="contact.html">Support</a>
+        <a href="cart.html">Cart (<b id="navCartCount">0</b>)</a>
+        <a class="btn btn-outline" href="login.html" id="btnLogin">Login</a>
+        <button class="btn" id="btnLogout" onclick="VV.logout()">Logout</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+
+    <!-- HERO -->
+    <div class="hero">
+      <div class="hero-card">
+        <h1>Welcome to Velvet Vogue</h1>
+        <p>Guests can view products & details. To buy products, please login or create an account.</p>
+        <div class="actions" style="justify-content:center">
+          <a class="btn" href="products.html">Start Shopping</a>
+          <a class="btn btn-outline" href="contact.html">Customer Support</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- FEATURED -->
+    <div class="panel" style="margin-top:18px;">
+      <h2 style="margin:0 0 12px;">Featured Products</h2>
+      <div id="featuredGrid" class="grid"></div>
+      <div id="featuredStatus" class="notice" style="display:none"></div>
+    </div>
+
+    <!-- ABOUT -->
+    <div class="panel" style="margin-top:18px;" id="about">
+      <h2 style="margin:0 0 10px;">About Velvet Vogue</h2>
+      <p style="margin:0;color:#6b7280;line-height:1.8">
+        Velvet Vogue is a modern e-commerce demo website built using HTML, CSS, JavaScript and PHP/MySQL.
+        Customers can browse products, select color variants and sizes, add items to cart, and checkout using
+        Cash on Delivery or Card Payment. The admin dashboard supports inserting and updating products, managing
+        variants (color, image, price, sizes and stock), and viewing customer orders.
+      </p>
+    </div>
+
+  </div>
+
+  <div class="footer">
+    <b>@ Velvet Vogue</b> • All rights reserved
+  </div>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/home.js"></script>
+</body>
+</html>
+

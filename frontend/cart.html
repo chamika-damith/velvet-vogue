@@ -1,0 +1,58 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Velvet Vogue | Cart</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="inner">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo.png" alt="Velvet Vogue">
+        <span>Velvet Vogue</span>
+      </a>
+
+      <div class="nav">
+        <span class="pill" id="navUser">Guest</span>
+        <a href="products.html">Shop</a>
+        <a href="order-history.html" id="navOrders">My Orders</a>
+        <a href="cart.html">Cart (<b id="navCartCount">0</b>)</a>
+        <a class="btn btn-outline" href="login.html" id="btnLogin">Login</a>
+        <button class="btn" id="btnLogout" onclick="VV.logout()">Logout</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="panel">
+      <h2 style="margin:0 0 10px;">Your Cart</h2>
+
+      <!-- ✅ show messages here too -->
+      <div id="statusTop" class="notice bad" style="display:none;margin:10px 0;"></div>
+
+      <!-- ✅ cart items render here -->
+      <div id="cartList"></div>
+
+      <div class="panel" style="margin-top:14px;">
+        <h3 style="margin:0 0 12px;">Total: <span id="total">Rs. 0.00</span></h3>
+        <a class="btn bigbtn" href="checkout.html" id="btnCheckout">Proceed to Checkout</a>
+
+        <!-- ✅ keep your status (bottom) -->
+        <div id="status" class="notice bad" style="display:none;margin-top:12px;"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <b>@ Velvet Vogue</b> • All rights reserved
+  </div>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/cart.js"></script>
+</body>
+</html>
+
+

@@ -1,0 +1,57 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Velvet Vogue | Support</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="inner">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo.png" alt="Velvet Vogue">
+        <span>Velvet Vogue</span>
+      </a>
+
+      <div class="nav">
+        <span class="pill" id="navUser">Guest</span>
+        <a href="products.html">Shop</a>
+        <a href="contact.html">Support</a>
+        <a href="cart.html">Cart (<b id="navCartCount">0</b>)</a>
+        <a class="btn btn-outline" href="login.html" id="btnLogin">Login</a>
+        <button class="btn" id="btnLogout" onclick="VV.logout()">Logout</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="panel" style="max-width:900px;margin:auto;">
+      <h2 style="margin:0 0 12px;">Customer Support</h2>
+
+      <div class="form-grid">
+        <input id="name" class="input" placeholder="Your name">
+        <input id="email" class="input" placeholder="Your email">
+      </div>
+
+      <div style="height:10px"></div>
+      <input id="subject" class="input" placeholder="Subject">
+      <div style="height:10px"></div>
+      <textarea id="message" class="input" rows="6" placeholder="Write your message..."></textarea>
+
+      <div style="height:12px"></div>
+      <button id="btnSend" class="btn bigbtn">Send</button>
+      <div id="msg" class="notice" style="display:none;margin-top:12px;"></div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <b>@ Velvet Vogue</b> • All rights reserved
+  </div>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/contact.js"></script>
+</body>
+</html>
+
